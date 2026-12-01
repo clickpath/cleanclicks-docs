@@ -39,7 +39,7 @@ Any mainstream consent platform (CookieYes, OneTrust, Cookiebot, Complianz, Iube
 2. **Add a "Do Not Sell or Share" link** in your footer that opens the CMP's opt-out control (most CMPs generate this link for you).
 3. **Enable GPC support in the CMP** so a browser-level GPC signal registers as an opt-out in the CMP's own records.
 4. **Update your privacy policy** to describe what you collect and how visitors opt out. Your CMP or counsel can help with the disclosure language.
-5. **Configure the CMP to coexist with CleanClicks** — classify `cc_*` cookies as Necessary/Functional and verify nothing blocks the CleanClicks script under reject. This part is fully documented in [CMP Configuration](/setup/cmp-configuration).
+5. **Configure the CMP to work with CleanClicks.** Give each CleanClicks cookie and storage item the category your approved consent model assigns. On WordPress, the categories our plugin registers are in [WordPress Setup](/setup/wordpress-setup#cookie-and-storage-classification). Then run the accept, reject, and GPC rows of the [test matrix](/setup/cmp-configuration#required-test-matrix). If the CMP blocks the CleanClicks script after a reject, contact support before you allowlist anything.
 
 ## What happens to your data per consent state
 
